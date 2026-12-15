@@ -1,0 +1,85 @@
+{
+  "version": "4.0.0",
+  "darkMode": true,
+  "gridEnabling": false,
+  "currentViewName": null,
+  "defaultView": {
+    "detailLevel": "All",
+    "relationshipMode": "All",
+    "tablePositions": [
+      {
+        "name": "users",
+        "schemaName": "public",
+        "x": 12,
+        "y": 366
+      },
+      {
+        "name": "user_addresses",
+        "schemaName": "public",
+        "x": 547.55517578125,
+        "y": 526
+      },
+      {
+        "name": "categories",
+        "schemaName": "public",
+        "x": 12,
+        "y": 32
+      },
+      {
+        "name": "products",
+        "schemaName": "public",
+        "x": 520.0081388641514,
+        "y": -80
+      },
+      {
+        "name": "product_images",
+        "schemaName": "public",
+        "x": 1140.62158203125,
+        "y": 32
+      },
+      {
+        "name": "product_variants",
+        "schemaName": "public",
+        "x": 1140.62158203125,
+        "y": 367
+      },
+      {
+        "name": "carts",
+        "schemaName": "public",
+        "x": 547.55517578125,
+        "y": 1419
+      },
+      {
+        "name": "cart_items",
+        "schemaName": "public",
+        "x": 1725.66455078125,
+        "y": 32
+      },
+      {
+        "name": "orders",
+        "schemaName": "public",
+        "x": 547.55517578125,
+        "y": 1052
+      },
+      {
+        "name": "order_items",
+        "schemaName": "public",
+        "x": 1140.62158203125,
+        "y": 669
+      },
+      {
+        "name": "reviews",
+        "schemaName": "public",
+        "x": 1140.62158203125,
+        "y": 1003
+      }
+    ],
+    "tableGroupCollapseStates": [],
+    "stickyNoteLayouts": [],
+    "referencePaths": [],
+    "elementPositions": [],
+    "groupCollapseStates": [],
+    "linkPaths": []
+  },
+  "views": {}
+}
